@@ -1,0 +1,6 @@
+import com.shoestore.model.*;import com.shoestore.service.*;import com.shoestore.controller.*;
+public class ShopTests {
+ static int passed=0;static void check(boolean ok,String label){if(!ok)throw new AssertionError(label);passed++;System.out.println("PASS "+label);}
+ static void rejects(Runnable r,String label){try{r.run();throw new AssertionError(label);}catch(IllegalArgumentException expected){passed++;System.out.println("PASS "+label);}}
+ public static void main(String[] args){Store store=new Store();ShoppingCart cart=new ShoppingCart();Shoe s=store.find("S001");cart.add(s,2);check(cart.getItems().size()==1,"cart item count");check(Math.abs(cart.subtotal()-179.98)<0.001,"subtotal");rejects(()->cart.add(s,7),"reject excess stock");check(new DiscountService().discount(179.98)==18.0,"10 percent discount rounded");Order o=new OrderService().checkout(new Customer("Test"),cart,Payment.Method.CASH);check(Math.abs(o.getTotal()-161.98)<0.001,"discounted total");check(s.getStock()==6,"stock decremented");check(cart.isEmpty(),"cart cleared");rejects(()->new Shoe("x","a","b","c","d",42,-1,1),"reject negative price");check(new ShopController().search("Nike").size()==2,"brand search");System.out.println("Tests passed: "+passed);}
+}

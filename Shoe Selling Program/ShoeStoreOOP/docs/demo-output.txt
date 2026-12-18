@@ -1,0 +1,14 @@
+Catalog entries: 8
+SHOE STORE RECEIPT
+Order: 87CC1354
+Customer: Demo Customer
+Date: 2026-12-17T01:07:46.629681753
+
+Nike Air Runner | EU 42 | Black x1 = EUR 89.99
+Adidas Street Classic | EU 39 | White x1 = EUR 74.50
+
+Subtotal: EUR 164.49
+Discount: EUR 16.45
+Total: EUR 148.04
+Payment: CASH (simulated)
+

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Shoe Selling Program.iml" filepath="$PROJECT_DIR$/.idea/Shoe Selling Program.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ShoeStoreOOP/ShoeStoreOOP.iml" filepath="$PROJECT_DIR$/ShoeStoreOOP/ShoeStoreOOP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ShoeStoreOOP/src/ShoeStoreOOP2.iml" filepath="$PROJECT_DIR$/ShoeStoreOOP/src/ShoeStoreOOP2.iml" />
+    </modules>
+  </component>
+</project>
